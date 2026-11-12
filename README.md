@@ -2,7 +2,7 @@
 
 A Linux web service across two Availability Zones, with private application servers, automated instance replacement, centralized logs, and a measured recovery exercise.
 
-**Owner:** [Ivan Garza · devgarza-ai](https://github.com/devgarza-ai)<br>
+**Owner:** [Ivan Garza · devgarza-ai](https://github.com/devgarza-ai) · AWS Certified Cloud Practitioner (CLF-C02)<br>
 **Release:** `v1.0-console` · AWS operations portfolio
 
 [![XERJ Corpus Hub contributor](https://hub.xerj.org/contributors/devgarza-ai/badge.svg)](https://hub.xerj.org/contributors/devgarza-ai)
