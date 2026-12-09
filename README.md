@@ -55,7 +55,7 @@ Read the [recovery incident report](docs/incidents/recovery-incident.md), inspec
 - **Transport:** this release uses HTTP with synthetic page content. HTTPS, a custom domain, and production traffic were not implemented.
 - **Capacity:** the fixed two-instance ASG demonstrates replacement. Demand-based elasticity and load-capacity testing were not performed.
 - **Costs:** project-specific infrastructure charges and budget alert configuration/delivery are pending verification. The project is not represented as free to run.
-- **Provisioning:** this release documents the console build. Terraform is the planned next implementation, not a completed feature.
+- **Provisioning:** this release documents the console build. Its Terraform rebuild is planned, not a completed feature. Current [Terraform practice](https://github.com/devgarza-ai/terraform-practice), including [provider-free module and input-validation labs](https://github.com/devgarza-ai/terraform-practice/tree/main/reinforcement), is preparation for the rebuild and does not change this release's verified infrastructure or recovery results.
 
 ## Repository guide
 
@@ -85,6 +85,10 @@ bash -n scripts/bootstrap.sh
 ```
 
 These commands validate the public artifacts and recalculate the recorded test. They do not deploy AWS resources or perform another failure exercise. The GitHub workflow runs the same local checks.
+
+## Related portfolio
+
+[Cloud engineering foundations](https://github.com/devgarza-ai/git-practice) · [AWS Cloud Labs](https://github.com/devgarza-ai/aws-cloud-labs) · [Terraform practice](https://github.com/devgarza-ai/terraform-practice)
 
 ## Ownership and implementation context
 
